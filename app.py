@@ -16,7 +16,7 @@ from google.genai import types
 DATA_DIR = os.environ.get("RAG_DATA_DIR", "data")
 EMBED_MODEL_NAME = os.environ.get("EMBED_MODEL", "all-MiniLM-L6-v2")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "models/gemini-2.5-flash")
-GEMINI_API_KEY = os.environ.get("GOOGLE_API_KEY", "AIzaSyD4fzgBcEXTDU43lG7URuD3hvNF9tfcMkw") or os.environ.get("GEMINI_API_KEY")
+GEMINI_API_KEY = os.environ.get("GOOGLE_API_KEY", "AIzaSyBOvxQjkwgIDaFcVPhs9AjjlZSQKI6M8Og") or os.environ.get("GEMINI_API_KEY")
 
 # ---------------------------
 # Flask + globals
