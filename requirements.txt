@@ -1,0 +1,7 @@
+flask
+faiss-cpu
+numpy
+nltk
+sentence-transformers
+google-genai
+torch==2.5.1
